@@ -1,4 +1,3 @@
-Welcome to the Z_University wiki!
 2020.12.23
 1.画Gui页面
 A.先设计一个500*200的窗体
