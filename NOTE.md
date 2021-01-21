@@ -113,4 +113,14 @@ https://www.w3cschool.cn/regexp/x9hf1pq9.html
 [[1, 2, 3], [1, 2, 3]]
 
 `
- 
+
+**1.arraycopy**
+public static void arraycopy(Object src, int srcPos, Object dest, int destPos, int length)
+
+代码解释:
+
+　　* Object src : 原数组
+*    int srcPos : 从元数据的起始位置开始
+* 　　Object dest : 目标数组
+* 　　int destPos : 目标数组的开始起始位置
+* 　　int length  : 要copy的数组的长度 
